@@ -1,0 +1,122 @@
+{
+ "ATL": {
+  "url": "https://www.atl.com/times/",
+  "status": 403,
+  "type": "text/html; charset=UTF-8",
+  "size": 5011,
+  "mentions_minutes": 1,
+  "snippet": "charset=UTF-8\"><meta content=\"width=device-width,initial-scale=1\"><meta &#39;none&#39;; &#39;nonce-k7Nfu2nJ16EYhsRhtpycSL&#39; &#39;unsafe-eval&#39; &#39;none&#39;; &#39;unsafe-inline&#39;; &#39;self&#39; &#39;self&#39; &#39;self&#39; &#39;self&#39; &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media 720px"
+ },
+ "LAX": {
+  "url": "https://www.flylax.com/wait-times",
+  "status": 403,
+  "type": "text/html; charset=UTF-8",
+  "size": 5094,
+  "mentions_minutes": 1,
+  "snippet": "charset=UTF-8\"><meta content=\"width=device-width,initial-scale=1\"><meta &#39;none&#39;; &#39;nonce-i7EhM6C5BHMDEpKhSPSyFA&#39; &#39;unsafe-eval&#39; &#39;none&#39;; &#39;unsafe-inline&#39;; &#39;self&#39; &#39;self&#39; &#39;self&#39; &#39;self&#39; &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media 720px"
+ },
+ "DFW": {
+  "url": "https://www.dfwairport.com/security/",
+  "status": 200,
+  "type": "text/html",
+  "size": 596949,
+  "mentions_minutes": 333,
+  "snippet": "charSet=\"utf-8\" sizes=\"180x180\" sizes=\"32x32\" href=\"/favicon-32x32.png\" sizes=\"16x16\" href=\"/favicon-16x16.png\" content=\"app-id=587942745\" f=d.getElementsByTagName(s)[0], })(window,document,'script','dataLayer','GTM-P347LN');</script><link href=\"/_next/static/media/586e57b3d60ee73a-s.p.woff2\" type=\"font/woff2\" href=\"/_next/static/css/bb2e949faa148793.css\" href=\"/_next/static/css/bb2e949faa148793.css\" src=\"/_next/static/chunks/polyfills-42372ed130431b0a.js\"></script><script src=\"/_next/static/chunks/webpack-17b1ab4b31c8937e.js\" src=\"/_next/static/chunks/framework-fe867924812c5903.js\" src=\"/_nex"
+ },
+ "DEN": {
+  "url": "https://www.flydenver.com/security/",
+  "status": 403,
+  "type": "text/html; charset=UTF-8",
+  "size": 5055,
+  "mentions_minutes": 1,
+  "snippet": "charset=UTF-8\"><meta content=\"width=device-width,initial-scale=1\"><meta &#39;none&#39;; &#39;nonce-zgQ6UBG3DlrlueCqKw94Nf&#39; &#39;unsafe-eval&#39; &#39;none&#39;; &#39;unsafe-inline&#39;; &#39;self&#39; &#39;self&#39; &#39;self&#39; &#39;self&#39; &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media 720px"
+ },
+ "SEA": {
+  "url": "https://www.portseattle.org/sea-tac/security-wait-times",
+  "status": 404,
+  "type": "text/html; charset=utf-8",
+  "size": 67249,
+  "mentions_minutes": 16,
+  "snippet": "http://purl.org/rss/1.0/modules/content/ http://xmlns.com/foaf/0.1/ http://www.w3.org/2000/01/rdf-schema# http://www.w3.org/2004/02/skos/core# http://www.w3.org/2001/XMLSchema# f=d.getElementsByTagName(s)[0], })(window,document,'script','dataLayer','GTM-TW5X6VP');</script> 982526087 src=\"https://www.googletagmanager.com/gtag/js?id=AW-982526087\"></script> 'AW-982526087'); 982526087 charset=\"utf-8\" src=\"https://www.googletagmanager.com/gtag/js?id=G-ZR4W516B17\"></script> \"G-ZR4W516B17\", {\"groups\":\"default\",\"page_location\":\"/404.html?page=\" content=\"47.448889; -122.309444\" 11 initial-scale=1.0\" hr"
+ },
+ "MIA": {
+  "url": "https://www.miami-airport.com/tsa-waittimes.asp",
+  "status": 200,
+  "type": "text/html",
+  "size": 29315,
+  "mentions_minutes": 14,
+  "snippet": "charset=\"utf-8\"> initial-scale=1\"> 3 href=\"https://fonts.googleapis.com/css?family=Oxygen:400,700\" href=\"https://maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.min.css\" IE10 8 href=\"css/ie10-viewport-bug-workaround.css\" HTML5 IE8 HTML5 9]> src=\"https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js\"></script> src=\"https://oss.maxcdn.com/respond/1.4.2/respond.min.js\"></script> href=\"css/custom.css?Version01\" src='//cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js'></script> src='https://www.miamidade.gov/resources/js/1.8.2.jquery.min.js'></script> src='js/2.0.0.jquery.min"
+ },
+ "MCO": {
+  "url": "https://flymco.com/security/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 333851,
+  "mentions_minutes": 171,
+  "snippet": "charSet=\"utf-8\"/><meta initial-scale=1\"/><meta initial-scale=1, //images.ctfassets.net/qiecpoxp4bka/5NUogu5eMwq8wgKioicWIw/409704a57b0e6d420b3049df0864b61d/Security-Checkpoint.jpg?fit=scale&amp;fm=jpg&amp;fl=progressive&amp;q=98&amp;w=400 400w, //images.ctfassets.net/qiecpoxp4bka/5NUogu5eMwq8wgKioicWIw/409704a57b0e6d420b3049df0864b61d/Security-Checkpoint.jpg?fit=scale&amp;fm=jpg&amp;fl=progressive&amp;q=98&amp;w=600 600w, //images.ctfassets.net/qiecpoxp4bka/5NUogu5eMwq8wgKioicWIw/409704a57b0e6d420b3049df0864b61d/Security-Checkpoint.jpg?fit=scale&amp;fm=jpg&amp;fl=progressive&amp;q=98&amp;w=800"
+ },
+ "PHX": {
+  "url": "https://www.skyharbor.com/security/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 10011,
+  "mentions_minutes": 5,
+  "snippet": "content=\"0;url='https://www.skyharbor.com/airport-business/security-badging/'\" g=!1,f=!1,m={initialize:!0,queue:[],sv:\"5\",version:2,config:d};function 1===t.length&&(t=\"0\"+t),t}return e.getUTCFullYear()+\"-\"+t(1+e.getUTCMonth())+\"-\"+t(e.getUTCDate())+\"T\"+t(e.getUTCHours())+\":\"+t(e.getUTCMinutes())+\":\"+t(e.getUTCSeconds())+\".\"+((e.getUTCMilliseconds()/1e3).toFixed(3)+\"\").slice(2,5)+\"Z\"}(),iKey:e,name:\"Microsoft.ApplicationInsights.\"+e.replace(/-/g,\"\")+\".\"+t,sampleRate:100,tags:n,data:{baseData:{ver:2}}}}var t,n,a,i,r,o,s,c,u,p,l;g=!0,m.queue=[],f||(f=!0,t=h,s=function(){var n=t.split(\";\"),a=0;a<"
+ },
+ "JFK": {
+  "url": "https://avi-prod-mpp-webapp-api.azurewebsites.net/api/v1/SecurityWaitTimesPoints/JFK",
+  "status": 401,
+  "type": null,
+  "size": 0,
+  "mentions_minutes": 0,
+  "snippet": ""
+ },
+ "LGA": {
+  "url": "https://avi-prod-mpp-webapp-api.azurewebsites.net/api/v1/SecurityWaitTimesPoints/LGA",
+  "status": 401,
+  "type": null,
+  "size": 0,
+  "mentions_minutes": 0,
+  "snippet": ""
+ },
+ "EWR": {
+  "url": "https://avi-prod-mpp-webapp-api.azurewebsites.net/api/v1/SecurityWaitTimesPoints/EWR",
+  "status": 401,
+  "type": null,
+  "size": 0,
+  "mentions_minutes": 0,
+  "snippet": ""
+ },
+ "IAH": {
+  "url": "https://www.fly2houston.com/iah/security",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 338177,
+  "mentions_minutes": 98,
+  "snippet": "charSet=\"utf-8\"/><meta initial-scale=1\"/><link href=\"/_next/static/assets/iah-logo_a4de1a3e1824793eb95af42ea9e2504f.webp\"/><link href=\"/_next/static/assets/download-apple_eded375b3abd0fa65a65aa5ba9514130.png\"/><link href=\"/_next/static/assets/download-google_1d492c2d197e0b7e14fe6775fe5b9567.png\"/><link href=\"/_next/static/chunks/webpack-9fc7d5c845326d99.js\"/><script src=\"/_next/static/chunks/4bd1b696-4ad626a4182f123f.js\" src=\"/_next/static/chunks/ed9f2dc4-6ef82d87277a99ce.js\" src=\"/_next/static/chunks/74fc6da2-a75fdbad9572db3d.js\" src=\"/_next/static/chunks/4597-e74e998ce3da5aa3.js\" src=\"/_next"
+ },
+ "CLT": {
+  "url": "https://www.cltairport.com/airport-info/security/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 250368,
+  "mentions_minutes": 91,
+  "snippet": "charSet=\"utf-8\" initial-scale=1\" src=\"https://www.googletagmanager.com/gtag/js?id=UA-124804021-1\" src=\"https://app-script.monsido.com/v2/monsido-script.js\" src=\"https://www.googletagmanager.com/gtm.js?id=GTM-MWM7XDDJ\"></script><meta sizes=\"96x96\" content=\"#00778b\" content=\"app-id=1459226423\" href=\"/_next/static/css/2c42a2dd5b4cf8fc.css\" href=\"/_next/static/css/6894d595d9f9d095.css\" 'UA-124804021-1'); 'G-GSJ3VFZWD9'); 'AW-689938949'); 'DC-13100154'); 'e_Lwa6MsWadK0S3deDn_ng', o={ti:\"17228038\"};o.q=w[u],w[u]=new UET(o),w[u].push(\"pageLoad\")},n=d.createElement(t),n.src=r,n.async=1,n.onload=n.onre"
+ },
+ "BOS": {
+  "url": "https://www.massport.com/logan-airport/at-the-airport/security/",
+  "status": 404,
+  "type": "text/html; charset=utf-8",
+  "size": 72026,
+  "mentions_minutes": 18,
+  "snippet": "charset=\"utf-8\" href=\"https://www.massport.com/404\" href=\"https://www.massport.com/node/8761\" content=\"https://www.massport.com/404\" content=\"404 11 initial-scale=1.0\" <title>404 href=\"https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&family=Work+Sans:wght@700&display=swap\" href=\"https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&family=Work+Sans:wght@700&display=swap\"> href=\"/sites/default/files/css/css_h57KAix51Z21xO7eCmv6JYCNiDBG83WpSmZZ0dh8JkA.css?delta=0&amp;language=en&amp;theme=massport&amp;include=eJxFykEKwCAMBMAPib5prUFbYg1ZBfv7nkqvwxzDJRVfBo24sE"
+ },
+ "MSP": {
+  "url": "https://www.mspairport.com/airport/security-screening",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "size": 67156,
+  "mentions_minutes": 33,
+  "snippet": "charset=\"utf-8\" 11 initial-scale=1.0\" sizes=\"180x180\" sizes=\"32x32\" href=\"/sites/default/files/favicon/msp/favicon-32x32.png\" sizes=\"16x16\" href=\"/sites/default/files/favicon/msp/favicon-16x16.png\" color=\"#184a7d\" content=\"#184a7d\" content=\"#184a7d\" href=\"https://www.mspairport.com/node/1261\" href=\"/sites/default/files/css/css_MP4d3jl5xURnQ0rVw3A5SrpBYFS_8UzloWsckWybfs8.css?delta=0&amp;language=en&amp;theme=msp_airport&amp;include=eJxVj-EKwzAIhF_INY9UTOLabEkUtWN9-3WBsvXHfRyniJdQPK0YIhpBYqWQdROsEz7wDdS9-D5Ti5RDOlYLd3hWVA6D__7GL1ItmaCVxD0MTs0EDs1YVFg93Lm7XZKlcsQ6m--VrhNh-d4EQcVFUVY7n_sl09Zli7XYS"
+ }
+}
