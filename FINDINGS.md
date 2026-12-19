@@ -48,3 +48,20 @@ Arrive ~1 week after each week ends → no use for trading the current week.
 ## Re-test in ~2–4 weeks
 FAA ground stops, search interest, road traffic (if key added) and order-book depth only have value
 once a few weeks of history exist. Re-run `models/features.py` with them added as candidate features.
+
+## Search history (Google Trends, 2024–2026 daily, stitched) — REJECTED (Dec 18 night)
+Feature: y/y change in searches on Fri/Sat/Sun (elapsed but not yet reported by TSA), net of the same for reported days.
+| term | P(log loss better) | log-loss gain | profit ($100/trade) |
+|---|---|---|---|
+| flight status | 0.01 | −8.0 | $5,566 (285) |
+| tsa wait times | 0.04 | −5.8 | $6,780 (284) |
+| airport parking | 0.14 | −3.5 | $6,158 (286) |
+| average of all three | 0.04 | −7.3 | $6,955 (280) |
+Baseline: $6,100 on 274 trades. Every version made forecasts worse; the profit bumps are noise.
+Y/y weekend 'flight status' searches vs y/y TSA counts: correlation −0.11 (303 days) — the daily index is too coarse/noisy.
+The live hourly collector keeps running in case intraday search does better; re-test in a few weeks.
+Also: holiday weeks → user prefers to skip them entirely rather than model them.
+
+## New collectors (Dec 18 night)
+- `nws_alerts` (hourly): active NWS alerts at the 25 hubs (winter storm / ice warnings precede cancellations).
+- `release_watch` (every 5 min, weekdays 13:00–14:55 UTC): TSA page + KXTSAW top of book, to measure how fast the market reprices after TSA's ~9 AM ET post.
