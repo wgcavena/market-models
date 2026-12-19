@@ -1,0 +1,10 @@
+[{"airport":"ATL","name":"I-85 to terminal","from":"33.7000,-84.4000","to":"33.6407,-84.4277"},
+{"airport":"DFW","name":"TX-114 north entry to terminals","from":"32.9750,-97.0400","to":"32.8998,-97.0403"},
+{"airport":"DEN","name":"Pena Blvd from I-70","from":"39.7850,-104.7850","to":"39.8561,-104.6737"},
+{"airport":"ORD","name":"I-190 from I-294","from":"41.9860,-87.8650","to":"41.9786,-87.9048"},
+{"airport":"LAX","name":"I-105 to World Way","from":"33.9300,-118.3300","to":"33.9425,-118.4081"},
+{"airport":"JFK","name":"Van Wyck to terminals","from":"40.6900,-73.8050","to":"40.6413,-73.7781"},
+{"airport":"LAS","name":"I-15 Tropicana to terminal","from":"36.1000,-115.1800","to":"36.0840,-115.1537"},
+{"airport":"MCO","name":"SR-528 to terminal","from":"28.4700,-81.3300","to":"28.4312,-81.3081"},
+{"airport":"CLT","name":"Billy Graham Pkwy to terminal","from":"35.2300,-80.8900","to":"35.2140,-80.9431"},
+{"airport":"SEA","name":"SR-518 to terminal","from":"47.4900,-122.2900","to":"47.4502,-122.3088"}]
