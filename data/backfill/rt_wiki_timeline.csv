@@ -1,4 +1,42 @@
 film,close,page,rev_ts,score,n_reviews
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T17:45:12Z,35,17
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T17:55:39Z,33,18
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T18:37:42Z,29,21
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T18:44:13Z,30,23
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T19:23:09Z,28,25
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T20:00:51Z,24,29
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T20:20:07Z,22,32
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T22:20:55Z,21,33
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T22:38:12Z,23,33
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T22:38:21Z,23,35
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-21T22:57:15Z,22,37
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T01:09:20Z,21,38
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T02:16:58Z,20,40
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T04:52:09Z,20,41
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T09:56:20Z,18,41
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T09:56:35Z,18,44
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T15:30:28Z,17,47
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T18:06:47Z,17,53
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T19:05:12Z,18,56
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T19:45:07Z,20,65
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T20:16:09Z,20,66
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T21:49:41Z,21,71
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-22T23:23:26Z,21,72
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-23T01:00:46Z,23,74
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-23T04:41:35Z,24,75
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-23T06:01:35Z,25,76
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-23T20:09:11Z,22,96
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-23T22:21:22Z,22,105
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-23T23:12:47Z,21,109
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-24T00:06:56Z,21,110
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-24T04:09:30Z,20,114
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-24T22:04:22Z,20,121
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-25T17:58:15Z,20,122
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-27T12:03:02Z,22,141
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-27T14:30:48Z,20,122
+Mercy,2026-01-26T15:00:00+00:00,Mercy (2026 film),2026-01-28T04:12:27Z,24,148
+Shelter,2026-02-02T15:00:00+00:00,Shelter (2026 film),2026-01-31T02:21:11Z,65,4
+Shelter,2026-02-02T15:00:00+00:00,Shelter (2026 film),2026-02-01T16:35:03Z,64,4
 Whistle,2026-02-09T15:00:00+00:00,Whistle (2025 film),2026-02-04T16:03:23Z,73,11
 Whistle,2026-02-09T15:00:00+00:00,Whistle (2025 film),2026-02-04T20:10:49Z,67,18
 Whistle,2026-02-09T15:00:00+00:00,Whistle (2025 film),2026-02-05T00:13:44Z,63,24
@@ -13,8 +51,23 @@ Whistle,2026-02-09T15:00:00+00:00,Whistle (2025 film),2026-02-07T23:13:45Z,58,65
 Whistle,2026-02-09T15:00:00+00:00,Whistle (2025 film),2026-02-09T13:51:35Z,61,69
 Whistle,2026-02-09T15:00:00+00:00,Whistle (2025 film),2026-02-10T15:31:15Z,60,73
 Whistle,2026-02-09T15:00:00+00:00,Whistle (2025 film),2026-02-11T11:55:16Z,62,77
-How to Make a Killing,2026-02-23T15:00:00+00:00,How to Make a Killing,2026-02-18T17:45:03Z,50,30
-Scream 7,2026-03-02T15:00:00+00:00,Scream (franchise),2026-01-07T06:08:47Z,78,130
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-09T20:42:14Z,70,47
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-09T21:43:56Z,73,52
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-09T22:13:05Z,71,56
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-09T23:17:01Z,73,59
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-09T23:42:40Z,69,62
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-10T00:21:17Z,70,64
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-10T11:48:18Z,71,72
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-10T15:34:31Z,71,75
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-10T16:55:15Z,70,81
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-10T18:08:15Z,71,82
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-10T19:19:27Z,70,86
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-10T20:34:25Z,69,88
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-11T00:01:44Z,71,99
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-11T00:18:15Z,71,100
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-11T01:25:44Z,71,103
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-11T04:14:04Z,71,108
+Wuthering Heights,2026-02-16T15:00:00+00:00,Wuthering Heights (2026 film),2026-02-11T14:58:22Z,72,112
 Reminders of Him,2026-03-16T14:00:00+00:00,Reminders of Him,2026-03-11T16:43:20Z,70,10
 Reminders of Him,2026-03-16T14:00:00+00:00,Reminders of Him,2026-03-11T18:09:31Z,67,18
 Reminders of Him,2026-03-16T14:00:00+00:00,Reminders of Him,2026-03-12T01:15:52Z,58,31
@@ -28,6 +81,55 @@ Reminders of Him,2026-03-16T14:00:00+00:00,Reminders of Him,2026-03-14T00:38:00Z
 Reminders of Him,2026-03-16T14:00:00+00:00,Reminders of Him,2026-03-14T17:16:59Z,57,74
 Reminders of Him,2026-03-16T14:00:00+00:00,Reminders of Him,2026-03-14T22:02:44Z,56,77
 Reminders of Him,2026-03-16T14:00:00+00:00,Reminders of Him,2026-03-17T21:22:47Z,55,4
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T14:12:23Z,26,41
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T14:16:06Z,24,45
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T14:26:39Z,24,46
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T14:30:34Z,27,48
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T14:54:12Z,30,50
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T14:57:53Z,27,51
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T15:06:55Z,27,52
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T15:32:38Z,27,55
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T15:46:20Z,29,56
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T16:06:58Z,31,59
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T16:27:24Z,32,62
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T16:46:34Z,32,63
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T17:27:01Z,30,69
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T17:33:50Z,31,71
+Michael,2026-04-27T14:00:00+00:00,Michael (2026 film),2026-04-21T17:55:04Z,31,75
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-23T05:47:17Z,40,10
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-23T18:22:20Z,36,11
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-24T18:39:19Z,38,13
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-24T20:39:54Z,36,14
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-27T19:14:28Z,31,16
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-28T19:01:27Z,29,17
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-28T23:35:50Z,32,19
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-29T10:21:47Z,27,19
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-29T10:22:06Z,27,22
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-29T16:18:33Z,26,23
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-29T22:28:43Z,25,24
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-30T03:13:53Z,24,25
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-30T15:56:52Z,23,26
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-30T21:27:26Z,21,28
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-30T22:09:23Z,24,29
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-04-30T23:32:20Z,22,32
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-05-01T03:28:33Z,21,34
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-05-01T07:33:17Z,23,35
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-05-01T17:15:08Z,26,4
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-05-01T22:44:51Z,24,4
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-05-02T03:40:37Z,23,4
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-05-02T21:30:13Z,25,4
+Animal Farm,2026-05-04T14:00:00+00:00,Animal Farm (2025 film),2026-05-04T10:09:02Z,24,4
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-09T12:51:35Z,65,134
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-09T20:28:10Z,65,136
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-10T04:34:11Z,65,139
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-10T23:48:34Z,65,141
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-11T14:43:28Z,66,141
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-11T14:51:20Z,66,145
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-11T20:17:48Z,65,153
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-11T22:55:39Z,65,155
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-12T17:58:42Z,65,157
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-12T18:19:44Z,65,158
+Mortal Kombat II,2026-05-11T14:00:00+00:00,Mortal Kombat II (film),2026-05-13T03:48:06Z,64,160
 Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-11T14:00:00+00:00,Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-07T17:26:16Z,88,24
 Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-11T14:00:00+00:00,Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-07T20:19:35Z,87,31
 Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-11T14:00:00+00:00,Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-08T10:08:06Z,89,36
@@ -36,8 +138,170 @@ Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-11T14:00:00+
 Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-11T14:00:00+00:00,Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-09T11:33:38Z,93,54
 Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-11T14:00:00+00:00,Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-10T01:22:46Z,93,57
 Billie Eilish - Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-11T14:00:00+00:00,Billie Eilish – Hit Me Hard and Soft: The Tour (Live in 3D),2026-05-12T01:45:24Z,94,62
-Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (film series),2026-03-26T12:13:29Z,51,119
-Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (film series),2026-06-06T18:20:32Z,52,122
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-11T23:08:13Z,96,71
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-12T02:22:08Z,96,73
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-12T11:01:27Z,96,76
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-12T17:57:02Z,96,78
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-13T00:03:21Z,97,88
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-13T03:33:06Z,97,90
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-13T13:38:27Z,96,92
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-13T22:26:59Z,96,102
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-13T22:27:20Z,96,101
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-14T00:06:49Z,96,102
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-14T19:05:13Z,95,122
+Obsession,2026-05-18T14:00:00+00:00,Obsession (2025 film),2026-05-14T20:34:35Z,95,126
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-15T15:11:49Z,55,11
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-15T17:43:41Z,57,14
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-15T20:05:11Z,60,20
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-15T21:25:32Z,52,20
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-15T21:25:44Z,52,23
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-16T00:06:20Z,48,29
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-16T06:07:43Z,47,30
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-16T13:07:41Z,48,30
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-16T13:07:54Z,48,31
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-16T20:13:02Z,47,34
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-17T14:21:20Z,44,36
+In the Grey,2026-05-18T14:00:00+00:00,In the Grey,2026-05-18T22:21:41Z,46,41
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T13:25:52Z,58,43
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T13:29:01Z,63,49
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T13:39:35Z,62,52
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T13:44:08Z,65,57
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T14:28:22Z,63,68
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T15:54:16Z,61,77
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T17:18:03Z,62,86
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T18:06:31Z,60,92
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T19:00:25Z,60,99
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T19:20:30Z,60,100
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T19:37:27Z,60,101
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T19:44:15Z,60,102
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T20:00:37Z,60,103
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T21:10:32Z,61,104
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T21:43:41Z,60,105
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T22:50:26Z,60,106
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T23:08:50Z,60,107
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-19T23:25:33Z,59,108
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T00:15:27Z,60,109
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T00:43:58Z,60,110
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T01:07:41Z,60,111
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T01:19:12Z,60,112
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T02:06:29Z,60,113
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T02:33:23Z,61,143
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T02:37:56Z,61,114
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T04:05:29Z,61,115
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T05:07:14Z,61,116
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T06:06:29Z,60,118
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T10:07:15Z,60,119
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T12:47:20Z,60,120
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T16:33:12Z,61,122
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T20:14:13Z,60,129
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T20:19:13Z,60,130
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T21:16:37Z,60,131
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T22:53:21Z,61,132
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-20T23:44:30Z,60,133
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T10:51:38Z,60,135
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T15:36:04Z,61,143
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T17:10:14Z,61,144
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T19:28:29Z,62,149
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T20:09:29Z,61,154
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T20:24:28Z,61,155
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T20:49:55Z,61,157
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T22:28:43Z,61,162
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T22:56:57Z,61,163
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T23:07:12Z,62,167
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T23:12:13Z,61,168
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T23:28:48Z,61,170
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-21T23:52:29Z,61,171
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T01:31:03Z,61,172
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T02:52:48Z,61,173
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T03:43:00Z,61,174
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T16:34:26Z,63,193
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T18:49:43Z,63,199
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T19:47:32Z,64,203
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T20:05:47Z,64,204
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T20:58:37Z,64,207
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T22:16:48Z,63,208
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T22:32:41Z,64,209
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T22:57:20Z,64,211
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T23:09:52Z,64,212
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-22T23:46:56Z,64,213
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-23T00:33:12Z,64,214
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-23T02:37:04Z,64,215
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-23T05:18:09Z,63,216
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-23T15:33:17Z,64,220
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-23T18:12:54Z,63,221
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-23T19:03:47Z,63,222
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-23T21:22:58Z,63,224
+Star Wars: The Mandalorian and Grogu,2026-05-25T14:00:00+00:00,The Mandalorian and Grogu,2026-05-24T01:44:45Z,62,225
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-02T16:34:05Z,74,53
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-02T17:59:09Z,74,77
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-02T18:05:00Z,74,78
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-02T19:16:10Z,75,81
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-02T19:24:44Z,75,85
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-02T22:37:21Z,75,87
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-02T23:05:16Z,75,88
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T00:18:28Z,75,89
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T00:42:11Z,76,90
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T02:07:10Z,75,91
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T03:50:23Z,75,92
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T17:32:31Z,76,97
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T18:23:47Z,75,102
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T19:41:55Z,74,103
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T22:22:35Z,74,104
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-03T23:31:12Z,73,105
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T01:45:40Z,74,106
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T02:12:13Z,74,107
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T05:11:40Z,74,108
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T08:16:29Z,74,111
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T13:17:39Z,73,112
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T13:48:04Z,73,114
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T17:20:59Z,71,124
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T17:25:11Z,71,125
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T17:42:11Z,72,128
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T18:05:41Z,72,129
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T18:25:10Z,72,130
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T18:38:15Z,72,131
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T19:26:46Z,72,132
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T19:54:21Z,72,133
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T20:17:50Z,72,134
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T20:41:43Z,72,137
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T20:56:24Z,72,138
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T20:58:09Z,73,139
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-04T23:35:29Z,73,140
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T01:51:10Z,72,141
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T02:16:20Z,72,142
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T02:29:34Z,72,143
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T02:42:02Z,72,144
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T03:56:16Z,71,145
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T05:26:38Z,71,146
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T10:02:10Z,71,147
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T13:52:24Z,70,147
+Masters of the Universe,2026-06-08T14:00:00+00:00,Masters of the Universe (2026 film),2026-06-05T13:52:39Z,70,150
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T14:30:13Z,20,20
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T14:31:53Z,19,21
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T14:34:58Z,20,20
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T14:38:41Z,19,21
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T15:07:17Z,25,24
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T16:18:32Z,25,28
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T17:16:16Z,31,32
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T17:43:35Z,31,35
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T18:56:38Z,32,37
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T19:09:37Z,34,38
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T21:30:17Z,36,45
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-04T22:15:29Z,33,49
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T00:47:51Z,31,51
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T03:55:21Z,29,56
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T08:09:00Z,30,57
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T12:55:18Z,30,58
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T16:27:35Z,28,67
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T17:50:45Z,27,71
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T18:38:19Z,26,73
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T19:06:46Z,28,76
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T20:40:30Z,28,78
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T21:21:58Z,28,80
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T21:38:22Z,27,82
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T22:07:14Z,27,83
+Scary Movie,2026-06-08T14:00:00+00:00,Scary Movie (2026 film),2026-06-05T23:24:38Z,27,84
+Power Ballad,2026-06-08T14:00:00+00:00,Power Ballad (film),2026-03-22T15:05:08Z,100,21
 Power Ballad,2026-06-08T14:00:00+00:00,Power Ballad (film),2026-03-28T23:52:25Z,100,22
 Power Ballad,2026-06-08T14:00:00+00:00,Power Ballad (film),2026-03-30T22:59:35Z,96,23
 Power Ballad,2026-06-08T14:00:00+00:00,Power Ballad (film),2026-04-23T02:58:07Z,92,24
@@ -77,6 +341,56 @@ Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T18:18:03Z,90,
 Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T18:52:54Z,89,112
 Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T19:44:05Z,89,115
 Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T20:28:04Z,89,116
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T21:32:42Z,87,120
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T21:46:16Z,87,122
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T21:56:09Z,87,125
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T22:35:41Z,87,127
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-09T23:56:33Z,88,128
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T00:22:25Z,87,129
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T00:55:00Z,87,130
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T01:51:51Z,86,131
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T03:33:11Z,86,133
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T04:44:43Z,85,135
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T06:00:37Z,85,134
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T06:36:01Z,85,135
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T08:38:01Z,85,136
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T10:01:00Z,84,138
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T14:19:00Z,85,142
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T15:55:37Z,84,144
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T16:59:00Z,84,145
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T17:57:48Z,84,151
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T18:18:03Z,84,153
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T18:58:01Z,85,160
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T19:48:59Z,84,162
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T20:52:31Z,83,163
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T21:25:20Z,83,165
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T22:00:04Z,83,166
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T22:48:08Z,83,167
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-10T23:59:08Z,83,168
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T01:11:26Z,83,169
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T04:43:54Z,82,170
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T09:59:14Z,82,180
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T13:33:24Z,82,182
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T14:13:04Z,83,183
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T15:55:00Z,83,185
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T18:00:02Z,83,190
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T18:33:37Z,82,193
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T19:15:00Z,81,194
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T19:45:13Z,82,195
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T19:55:51Z,81,197
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T20:02:36Z,81,198
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T20:17:45Z,81,199
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T20:40:03Z,82,200
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T21:05:30Z,82,201
+Disclosure Day,2026-06-15T14:00:00+00:00,Disclosure Day,2026-06-11T21:21:03Z,81,202
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-10T15:56:43Z,91,11
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-11T00:51:08Z,86,14
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-11T18:08:28Z,89,18
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-11T21:17:58Z,92,24
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-12T17:11:58Z,85,33
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-13T01:26:40Z,84,38
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-14T03:42:53Z,83,41
+Stop! That! Train!,2026-06-15T14:00:00+00:00,Stop! That! Train!,2026-06-16T11:08:03Z,84,45
 The Death of Robin Hood,2026-06-22T14:00:00+00:00,The Death of Robin Hood,2026-06-13T19:15:42Z,71,28
 The Death of Robin Hood,2026-06-22T14:00:00+00:00,The Death of Robin Hood,2026-06-14T16:01:27Z,71,29
 The Death of Robin Hood,2026-06-22T14:00:00+00:00,The Death of Robin Hood,2026-06-14T16:42:45Z,72,29
@@ -109,6 +423,19 @@ The Death of Robin Hood,2026-06-22T14:00:00+00:00,The Death of Robin Hood,2026-0
 The Death of Robin Hood,2026-06-22T14:00:00+00:00,The Death of Robin Hood,2026-06-21T22:07:35Z,70,95
 The Death of Robin Hood,2026-06-22T14:00:00+00:00,The Death of Robin Hood,2026-06-21T22:07:46Z,70,97
 The Death of Robin Hood,2026-06-22T14:00:00+00:00,The Death of Robin Hood,2026-06-23T14:25:29Z,60,108
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-18T02:53:51Z,94,140
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-18T02:54:18Z,88,16
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-18T11:42:48Z,88,17
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-19T01:05:23Z,87,23
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-19T04:45:11Z,88,24
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-19T18:13:32Z,87,31
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-20T01:31:30Z,88,32
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-20T05:36:45Z,88,33
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-21T08:37:41Z,89,35
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-22T01:04:36Z,89,36
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-23T00:00:20Z,90,40
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-23T14:22:32Z,90,41
+Girls Like Girls,2026-06-22T14:00:00+00:00,Girls Like Girls (film),2026-06-23T17:41:37Z,91,43
 Jackass: Best and Last,2026-06-29T14:00:00+00:00,Jackass: Best and Last,2026-06-26T16:05:46Z,86,44
 Jackass: Best and Last,2026-06-29T14:00:00+00:00,Jackass: Best and Last,2026-06-26T18:53:03Z,88,52
 Jackass: Best and Last,2026-06-29T14:00:00+00:00,Jackass: Best and Last,2026-06-26T19:59:39Z,87,54
@@ -123,6 +450,38 @@ Jackass: Best and Last,2026-06-29T14:00:00+00:00,Jackass: Best and Last,2026-06-
 Jackass: Best and Last,2026-06-29T14:00:00+00:00,Jackass: Best and Last,2026-06-28T22:37:25Z,88,67
 Jackass: Best and Last,2026-06-29T14:00:00+00:00,Jackass: Best and Last,2026-06-29T09:42:05Z,88,68
 Jackass: Best and Last,2026-06-29T14:00:00+00:00,Jackass: Best and Last,2026-07-01T07:39:45Z,89,80
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T19:00:13Z,93,40
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T19:05:41Z,93,41
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T19:18:33Z,93,42
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T20:24:56Z,93,43
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T20:56:48Z,93,46
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T21:07:07Z,92,48
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T22:17:07Z,92,50
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T22:51:34Z,92,51
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T23:12:06Z,90,52
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-06-30T23:36:41Z,91,53
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T01:44:50Z,89,54
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T05:37:26Z,89,55
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T11:58:42Z,89,56
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T13:13:17Z,90,58
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T14:42:22Z,88,60
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T15:50:16Z,89,62
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T18:43:55Z,90,67
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T19:04:11Z,90,70
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T20:54:41Z,90,77
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T22:09:17Z,90,81
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-01T23:41:42Z,89,82
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T02:37:49Z,89,83
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T03:07:45Z,89,84
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T10:50:33Z,88,85
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T18:09:26Z,89,95
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T18:35:35Z,90,96
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T18:55:07Z,90,99
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T18:57:34Z,90,96
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T19:07:28Z,90,99
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T19:35:47Z,90,100
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T20:25:44Z,90,101
+Minions & Monsters,2026-07-06T14:00:00+00:00,Minions & Monsters,2026-07-02T21:05:13Z,90,102
 The Invite,2026-07-13T14:00:00+00:00,The Invite,2026-07-06T16:59:19Z,95,145
 The Invite,2026-07-13T14:00:00+00:00,The Invite,2026-07-06T20:50:06Z,95,148
 The Invite,2026-07-13T14:00:00+00:00,The Invite,2026-07-06T22:22:41Z,95,150
@@ -150,34 +509,6 @@ The Invite,2026-07-13T14:00:00+00:00,The Invite,2026-07-15T03:03:22Z,96,226
 The Invite,2026-07-13T14:00:00+00:00,The Invite,2026-07-15T05:15:00Z,96,227
 The Invite,2026-07-13T14:00:00+00:00,The Invite,2026-07-15T06:26:00Z,96,228
 Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-08T16:23:31Z,94,32
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-08T16:49:14Z,86,37
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-08T17:31:40Z,80,45
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-08T19:49:21Z,78,51
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-08T21:24:34Z,80,54
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-08T23:40:48Z,80,56
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T00:38:03Z,81,57
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T02:05:35Z,81,58
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T03:24:42Z,79,62
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T13:35:03Z,79,63
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T15:46:30Z,80,64
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T17:25:43Z,80,70
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T18:05:27Z,78,76
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T19:50:55Z,77,82
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-09T22:35:46Z,76,85
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-10T10:43:46Z,74,95
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-10T19:05:44Z,71,109
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-11T00:52:43Z,72,126
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-11T03:05:10Z,72,127
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-11T04:22:22Z,72,128
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-11T15:17:00Z,72,131
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-11T20:39:39Z,71,133
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-12T03:09:49Z,71,134
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-12T16:19:54Z,72,138
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-12T18:56:36Z,71,139
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-14T03:06:27Z,71,150
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-14T06:50:27Z,71,151
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-14T19:55:55Z,70,156
-Evil Dead Burn,2026-07-13T14:00:00+00:00,Evil Dead Burn,2026-07-15T02:42:05Z,69,156
 Pinocchio Unstrung,2026-07-27T14:00:00+00:00,Pinocchio Unstrung,2026-07-23T17:18:55Z,86,14
 Pinocchio Unstrung,2026-07-27T14:00:00+00:00,Pinocchio Unstrung,2026-07-24T15:03:22Z,87,15
 Pinocchio Unstrung,2026-07-27T14:00:00+00:00,Pinocchio Unstrung,2026-07-24T23:32:51Z,82,17
@@ -185,12 +516,154 @@ Pinocchio Unstrung,2026-07-27T14:00:00+00:00,Pinocchio Unstrung,2026-07-25T14:45
 Pinocchio Unstrung,2026-07-27T14:00:00+00:00,Pinocchio Unstrung,2026-07-27T21:41:44Z,76,21
 Pinocchio Unstrung,2026-07-27T14:00:00+00:00,Pinocchio Unstrung,2026-07-28T14:37:37Z,77,22
 Pinocchio Unstrung,2026-07-27T14:00:00+00:00,Pinocchio Unstrung,2026-07-28T23:42:04Z,74,23
-The End of Oak Street,2026-08-17T14:00:00+00:00,The End of Oak Street,2026-08-13T01:14:01Z,83,98
-The End of Oak Street,2026-08-17T14:00:00+00:00,The End of Oak Street,2026-08-13T02:01:32Z,83,99
-The End of Oak Street,2026-08-17T14:00:00+00:00,The End of Oak Street,2026-08-13T14:51:20Z,83,101
-The End of Oak Street,2026-08-17T14:00:00+00:00,The End of Oak Street,2026-08-13T15:13:09Z,84,105
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-07-29T17:20:33Z,100,21
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-07-29T19:08:20Z,100,27
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-07-30T05:13:15Z,100,33
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-07-30T14:16:14Z,100,34
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-07-30T23:34:53Z,97,36
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-07-31T15:26:26Z,97,39
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-08-01T17:58:42Z,98,40
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-08-07T18:17:04Z,94,48
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-08-08T00:45:15Z,95,80
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-08-09T21:11:53Z,95,83
+Tony,2026-08-10T14:00:00+00:00,Tony (2026 film),2026-08-10T21:50:12Z,96,89
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-14T13:32:00Z,65,20
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-14T15:40:06Z,68,20
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-14T15:40:23Z,68,22
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-14T18:48:24Z,73,26
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-14T23:07:27Z,72,26
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-14T23:07:41Z,72,29
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-15T22:13:41Z,73,29
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-15T22:14:00Z,73,33
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-16T23:32:59Z,72,33
+The Brink of War,2026-08-17T14:00:00+00:00,The Brink of War,2026-08-16T23:33:11Z,72,36
 Insidious: Out of the Further,2026-08-24T14:00:00+00:00,Insidious: Out of the Further,2026-08-19T16:31:05Z,55,22
-Runner,2026-09-14T14:00:00+00:00,Blade Runner,2026-07-02T15:25:13Z,89,132
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T16:58:15Z,94,31
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T18:08:45Z,94,32
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T18:35:04Z,94,33
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T18:40:30Z,94,32
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T19:43:13Z,94,36
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T20:52:49Z,95,37
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T21:07:10Z,95,38
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-12T23:59:28Z,95,42
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-13T01:46:46Z,95,45
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-13T02:45:21Z,95,43
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-13T15:46:28Z,96,45
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-13T19:58:44Z,96,47
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-14T20:07:15Z,96,56
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-14T22:09:56Z,96,57
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-15T02:39:29Z,97,57
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-15T20:07:22Z,97,59
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-17T10:28:19Z,97,61
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-17T19:30:52Z,95,61
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-19T02:54:05Z,95,66
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-19T19:02:25Z,96,66
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-20T13:41:22Z,96,76
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-20T22:03:37Z,95,81
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-21T12:11:23Z,95,85
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-22T04:26:00Z,95,88
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-22T18:40:55Z,96,88
+Coyote vs. Acme,2026-08-31T14:00:00+00:00,Coyote vs. Acme,2026-08-23T02:21:36Z,96,90
+It Ends,2026-08-31T14:00:00+00:00,It Ends,2026-06-10T05:08:15Z,100,24
+It Ends,2026-08-31T14:00:00+00:00,It Ends,2026-07-22T03:09:22Z,100,25
+It Ends,2026-08-31T14:00:00+00:00,It Ends,2026-07-31T15:29:35Z,96,26
+It Ends,2026-08-31T14:00:00+00:00,It Ends,2026-08-19T15:43:19Z,95,38
+It Ends,2026-08-31T14:00:00+00:00,It Ends,2026-08-21T03:09:47Z,94,54
+It Ends,2026-08-31T14:00:00+00:00,It Ends,2026-08-21T22:52:06Z,96,67
+It Ends,2026-08-31T14:00:00+00:00,It Ends,2026-08-29T02:04:34Z,92,105
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-08-31T19:23:15Z,79,19
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-08-31T20:02:14Z,80,20
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-01T04:21:41Z,76,25
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-01T12:22:54Z,73,26
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-01T18:38:19Z,75,28
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-02T09:01:20Z,74,34
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-02T14:23:48Z,74,35
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-03T01:31:18Z,74,43
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-03T17:43:46Z,68,53
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-03T23:00:03Z,59,68
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-04T03:39:01Z,60,72
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-04T08:37:41Z,59,74
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-04T17:39:53Z,57,84
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-05T00:30:44Z,54,95
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-06T02:24:12Z,54,100
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-07T01:18:33Z,56,106
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-08T00:26:03Z,57,109
+Onslaught,2026-09-07T14:00:00+00:00,Onslaught (film),2026-09-09T08:17:17Z,56,116
+The Uprising,2026-09-14T14:00:00+00:00,The Uprising (2026 film),2026-09-09T16:21:50Z,50,22
+The Uprising,2026-09-14T14:00:00+00:00,The Uprising (2026 film),2026-09-09T21:29:17Z,54,28
+The Weight,2026-09-21T14:00:00+00:00,The Weight (2026 film),2026-06-25T20:04:59Z,94,35
+The Weight,2026-09-21T14:00:00+00:00,The Weight (2026 film),2026-09-16T17:38:32Z,93,54
+The Weight,2026-09-21T14:00:00+00:00,The Weight (2026 film),2026-09-17T10:14:22Z,93,61
+The Weight,2026-09-21T14:00:00+00:00,The Weight (2026 film),2026-09-18T20:24:43Z,93,94
+The Weight,2026-09-21T14:00:00+00:00,The Weight (2026 film),2026-09-19T18:54:15Z,93,103
+The Weight,2026-09-21T14:00:00+00:00,The Weight (2026 film),2026-09-21T23:20:42Z,93,112
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T17:41:38Z,52,82
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T17:42:04Z,52,84
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T17:50:53Z,52,82
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T18:14:28Z,53,88
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T18:15:02Z,54,89
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T19:00:12Z,54,91
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T19:14:57Z,53,95
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T21:48:12Z,54,102
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T22:11:43Z,53,103
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-29T23:41:11Z,53,106
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T01:19:28Z,52,108
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T05:10:15Z,52,111
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T05:54:17Z,52,113
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T14:02:28Z,52,117
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T16:50:29Z,51,121
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T16:54:56Z,52,123
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T19:30:01Z,50,130
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T21:08:49Z,50,133
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T22:32:33Z,51,134
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-09-30T23:12:26Z,51,135
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-01T00:04:05Z,52,139
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-01T03:41:17Z,52,140
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-01T15:39:12Z,52,147
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-01T17:30:55Z,52,149
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-01T18:28:33Z,54,153
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-01T20:13:42Z,53,158
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T00:08:20Z,54,170
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T02:21:17Z,54,174
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T03:01:57Z,54,175
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T04:33:11Z,54,177
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T06:28:05Z,54,182
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T09:14:17Z,54,184
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T10:52:56Z,54,185
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T13:58:17Z,53,185
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T13:58:29Z,53,187
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T18:14:04Z,52,194
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T18:14:18Z,52,197
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T20:47:03Z,50,211
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T21:28:58Z,50,212
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-02T23:13:23Z,50,222
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T03:03:28Z,52,223
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T03:13:55Z,52,233
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T13:46:48Z,51,239
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T16:24:35Z,52,233
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T17:14:29Z,51,243
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T19:14:36Z,51,245
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T20:24:18Z,51,246
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T21:33:06Z,51,247
+Digger,2026-10-05T14:00:00+00:00,Digger (2026 film),2026-10-03T22:48:45Z,51,248
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-09-30T16:49:13Z,48,31
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-09-30T21:28:21Z,47,45
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-01T00:02:37Z,44,50
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-01T04:03:30Z,42,52
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-01T05:28:37Z,43,53
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-01T17:02:10Z,44,62
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-02T05:49:34Z,40,87
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-02T09:13:12Z,40,89
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-02T13:56:52Z,39,89
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-02T13:57:07Z,39,93
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-02T14:36:48Z,39,94
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-03T00:20:55Z,34,122
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-03T03:02:38Z,34,125
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-03T14:23:36Z,34,127
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-03T21:17:42Z,34,128
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-04T17:21:33Z,33,132
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-05T09:35:08Z,33,135
+Verity,2026-10-05T14:00:00+00:00,Verity (film),2026-10-06T15:40:00Z,34,149
 Other Mommy,2026-10-12T14:00:00+00:00,Other Mommy,2026-10-09T07:10:17Z,20,20
 Other Mommy,2026-10-12T14:00:00+00:00,Other Mommy,2026-10-09T13:26:23Z,17,23
 Other Mommy,2026-10-12T14:00:00+00:00,Other Mommy,2026-10-09T15:25:56Z,20,25
@@ -308,19 +781,36 @@ Sense and Sensibility,2026-10-19T14:00:00+00:00,Sense and Sensibility (2026 film
 Sense and Sensibility,2026-10-19T14:00:00+00:00,Sense and Sensibility (2026 film),2026-10-18T08:23:40Z,76,96
 Sense and Sensibility,2026-10-19T14:00:00+00:00,Sense and Sensibility (2026 film),2026-10-19T02:23:23Z,76,98
 Sense and Sensibility,2026-10-19T14:00:00+00:00,Sense and Sensibility (2026 film),2026-10-21T13:48:40Z,77,106
-Wicker,2026-11-02T15:00:00+00:00,The Wicker Man,2026-08-20T03:32:36Z,92,71
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-08-29T16:53:30Z,100,25
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-09-08T21:57:26Z,100,28
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-09-11T15:50:54Z,100,30
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-09-16T18:47:52Z,97,34
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-09-17T23:54:50Z,97,36
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-09-19T00:46:17Z,97,37
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-09-21T19:51:33Z,97,38
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-09-26T11:18:32Z,97,39
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-10-08T17:11:29Z,98,44
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-10-20T03:14:51Z,98,51
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-11-04T00:40:50Z,97,119
-The Only Living Pickpocket in New York,2026-11-02T15:00:00+00:00,The Only Living Pickpocket in New York,2026-11-04T09:03:38Z,98,121
+Klara and the Sun,2026-10-26T14:00:00+00:00,Klara and the Sun (film),2026-10-23T23:23:38Z,23,61
+Klara and the Sun,2026-10-26T14:00:00+00:00,Klara and the Sun (film),2026-10-24T03:51:56Z,24,62
+Klara and the Sun,2026-10-26T14:00:00+00:00,Klara and the Sun (film),2026-10-25T01:37:00Z,25,65
+Klara and the Sun,2026-10-26T14:00:00+00:00,Klara and the Sun (film),2026-10-25T06:45:57Z,24,66
+Klara and the Sun,2026-10-26T14:00:00+00:00,Klara and the Sun (film),2026-10-26T00:46:08Z,25,68
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-09-17T20:17:34Z,91,23
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-03T15:52:39Z,92,25
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-08T04:54:02Z,92,26
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-09T02:15:11Z,89,27
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-10T03:33:22Z,90,29
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-16T03:26:43Z,91,32
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-18T11:08:57Z,91,34
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-19T06:37:20Z,91,35
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-20T00:11:25Z,92,39
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-22T00:13:09Z,95,59
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-23T02:38:02Z,92,84
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-23T06:43:01Z,92,86
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-23T13:31:30Z,92,87
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-23T15:42:51Z,92,93
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-23T16:11:59Z,93,94
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-23T23:37:12Z,94,104
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-25T02:24:09Z,94,117
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-27T16:20:23Z,95,129
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-28T05:51:34Z,95,134
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-29T05:43:23Z,94,145
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-29T14:08:24Z,94,147
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-29T14:08:55Z,95,147
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-29T23:24:26Z,95,150
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-10-31T10:33:39Z,94,160
+Wicker,2026-11-02T15:00:00+00:00,Wicker (film),2026-11-01T10:24:30Z,94,162
 The Mongoose,2026-11-02T15:00:00+00:00,The Mongoose (film),2026-10-30T18:47:33Z,27,15
 The Mongoose,2026-11-02T15:00:00+00:00,The Mongoose (film),2026-10-30T21:18:57Z,33,18
 The Mongoose,2026-11-02T15:00:00+00:00,The Mongoose (film),2026-10-31T02:45:14Z,32,19
@@ -340,6 +830,29 @@ Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-10-25T02:
 Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-10-30T05:44:39Z,92,50
 Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-04T03:09:00Z,91,65
 Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-04T07:44:00Z,91,66
+Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-04T20:15:02Z,91,76
+Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-05T13:44:13Z,89,96
+Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-06T01:47:00Z,91,117
+Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-06T08:37:38Z,91,121
+Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-06T20:47:04Z,90,141
+Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-07T03:59:57Z,90,162
+Godzilla Minus Zero,2026-11-09T15:00:00+00:00,Godzilla Minus Zero,2026-11-07T17:56:27Z,90,164
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-17T17:23:04Z,72,58
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-17T17:48:48Z,71,59
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-17T18:19:35Z,70,61
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-17T21:50:37Z,72,69
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-18T02:32:14Z,74,78
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-18T03:00:48Z,75,79
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-18T06:29:26Z,75,80
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-19T12:12:37Z,72,107
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-19T12:13:34Z,71,108
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-19T16:38:12Z,69,114
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-19T20:34:36Z,66,125
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-19T23:42:02Z,67,129
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-20T09:08:48Z,67,134
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-20T12:08:46Z,68,136
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-20T20:26:33Z,67,157
+The Hunger Games: Sunrise on the Reaping,2026-11-23T15:00:00+00:00,The Hunger Games: Sunrise on the Reaping,2026-11-21T09:43:20Z,67,168
 I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-09-13T15:57:28Z,60,10
 I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-09-13T16:27:37Z,64,11
 I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-09-13T19:32:36Z,67,12
@@ -361,18 +874,46 @@ I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-06T15:30:22Z,88,78
 I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-06T19:20:33Z,88,81
 I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-07T04:02:32Z,88,92
 I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-12T09:09:41Z,88,113
+I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-15T03:55:56Z,86,137
+I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-17T11:22:29Z,87,143
+I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-19T11:54:57Z,88,158
+I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-21T21:15:21Z,89,186
+I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-23T07:39:12Z,89,190
+I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-23T21:04:17Z,90,192
+I Play Rocky,2026-11-23T15:00:00+00:00,I Play Rocky,2026-11-24T06:49:15Z,90,198
 The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-19T18:23:10Z,86,49
 The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-19T19:20:36Z,86,61
 The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-19T19:46:19Z,84,63
 The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-20T13:40:42Z,84,77
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-23T13:28:28Z,82,91
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-24T03:40:15Z,82,100
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-24T15:50:11Z,82,101
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-24T19:00:45Z,82,102
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-25T21:21:08Z,82,120
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-26T03:45:11Z,81,122
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-26T09:28:38Z,81,126
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-27T02:37:23Z,79,132
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-28T14:17:32Z,78,132
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-28T19:22:05Z,77,132
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-28T19:22:22Z,77,134
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-28T19:22:38Z,77,145
+The Further Mis-Adventures of Cliff Booth,2026-11-30T15:00:00+00:00,The Further Mis-Adventures of Cliff Booth,2026-11-30T04:07:28Z,77,151
 Violent Night 2,2026-12-07T15:00:00+00:00,Violent Night 2,2026-12-05T00:14:56Z,42,66
 Violent Night 2,2026-12-07T15:00:00+00:00,Violent Night 2,2026-12-05T05:59:36Z,42,68
 Violent Night 2,2026-12-07T15:00:00+00:00,Violent Night 2,2026-12-05T18:52:07Z,42,73
 ZERO A.D.: The Birth of Christ,2026-12-14T15:00:00+00:00,Zero A.D.: The Birth of Christ,2026-12-11T20:08:48Z,45,22
 ZERO A.D.: The Birth of Christ,2026-12-14T15:00:00+00:00,Zero A.D.: The Birth of Christ,2026-12-11T20:23:25Z,43,23
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-06T16:58:24Z,91,11
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-06T17:57:00Z,92,12
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-07T16:50:30Z,93,14
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-07T21:36:49Z,94,16
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-08T23:21:03Z,95,20
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-10T09:08:23Z,95,22
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-12T01:40:29Z,96,23
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-14T05:04:45Z,97,29
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-15T10:20:24Z,97,30
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-18T19:49:26Z,94,34
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-21T02:34:11Z,94,36
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-22T05:39:23Z,95,37
+Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-25T08:46:59Z,95,38
 Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-10-31T08:29:16Z,95,39
-Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-11-08T12:26:07Z,95,40
-Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-11-11T05:20:03Z,95,41
-Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-11-12T02:23:41Z,95,42
-Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-11-22T12:46:12Z,95,43
-Artificial,2027-01-11T15:00:00+00:00,Artificial (2026 film),2026-11-24T08:03:07Z,95,44
