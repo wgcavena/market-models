@@ -12,9 +12,10 @@ def now_utc():
 
 
 def get(url, params=None, tries=3, timeout=30, **kw):
+    h = {**UA, **kw.pop("headers", {})}
     for i in range(tries):
         try:
-            r = requests.get(url, params=params, headers=UA, timeout=timeout, **kw)
+            r = requests.get(url, params=params, headers=h, timeout=timeout, **kw)
             if r.status_code == 429:
                 time.sleep(5 * (i + 1)); continue
             r.raise_for_status()
