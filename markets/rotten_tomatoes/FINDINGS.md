@@ -42,3 +42,15 @@ Not financial advice.
 - Paper-trade the rule on live films for 4–6 weeks using collected quotes.
 - Wikipedia revision history → score + review-count timelines (to model the slide directly: how far scores fall from N reviews).
 - Split by genre/franchise, festival premieres vs wide releases, and whether reviews were embargoed at entry.
+
+## 3. Robustness (robustness.py)
+- **Held-out:** choosing the price range/horizon on the first 50 films only (to Jul 27) and testing on the next 50:
+  chosen rule (NO 35–90¢, 2wk/1wk/4d) **+$6,486** on 410 trades (P(loss) 0.17); the original 35–80¢, 1–2wk rule earned **+$7,586** on 223 (P(loss) 0.02).
+- **Worse fills:** +2¢ → $10,975; +3¢ → $9,696; +5¢ → $7,336 (P(loss) 0.06). Survives.
+- **One trade per strike** (earliest entry only): $9,263 on 314, P(loss) 0.009.
+- **Titles:** sequel/franchise-looking $2,890 (15 films, P 0.09); others $9,434 (79 films, P 0.02).
+- **Concentration:** top 5 films = $5,443 of $12,324; without them still $6,881. 52% of films positive (wins are lopsided).
+
+## 4. Live paper trading (started Dec 18)
+`collectors/rt_paper.py` runs hourly: enters a $100 paper NO when a live strike is 1–2 weeks out, mid 35–80¢, ≥100 contracts on the YES bid,
+entering at the real bid; settles from Kalshi's result. Log: `data/rt_paper/trades.csv`. No real orders.

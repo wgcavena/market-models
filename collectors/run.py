@@ -2,7 +2,7 @@
 import sys, traceback, importlib
 
 GROUPS = {
-    "hourly": ["kalshi", "road_traffic", "tsa_daily", "faa_status", "nws_alerts"],
+    "hourly": ["kalshi", "road_traffic", "tsa_daily", "faa_status", "nws_alerts", "rt_paper"],
     "release": ["release_watch"],
     "daily": ["weather_forecast", "search_trends"],
 }
