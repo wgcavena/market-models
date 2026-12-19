@@ -54,3 +54,15 @@ Not financial advice.
 ## 4. Live paper trading (started Dec 18)
 `collectors/rt_paper.py` runs hourly: enters a $100 paper NO when a live strike is 1–2 weeks out, mid 35–80¢, ≥100 contracts on the YES bid,
 entering at the real bid; settles from Kalshi's result. Log: `data/rt_paper/trades.csv`. No real orders.
+
+## 5. Does the slide depend on the film's early score? (not adopted)
+Final minus market-implied median at 1–2 weeks out, by implied score: <60: −5.3 · 60–75: −8.0 · 75–88: −1.8 · 88+: +0.1.
+The NO rule made $11.9K on films implied <75 vs $1.1K on 75+ — **but only in Aug–Dec**. In Jan–Jul both groups earned about the same
+($2.6K vs $2.1K) and the slide was larger for 75+ films. Unstable across halves, so the rule stays as is. Watch it in paper trading.
+
+## 6. Wikipedia score timelines (backfill/rt_wiki_timeline.py)
+Editors record the Tomatometer and review count in each film's reception section; revision history gives a timeline.
+First pass (28 films): **too stale to use as a live score.** Even 2h before settlement, the Wikipedia score differed from the final by
+~7 points (sd), while the market was nearly exact; editors update irregularly, so "current per Wikipedia" is often days old.
+A walk-forward model built on it lost badly to the market (Brier 0.142 vs 0.031; taker trades −$5K). Re-running on the full set
+with better page matching to confirm. A real live score feed would need a licensed source (e.g. OMDb API key).
