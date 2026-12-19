@@ -9,7 +9,7 @@ start, end = dt.date(2024, 1, 1), dt.date.today()
 wins = []; s = start
 while s < end:
     e = min(s + dt.timedelta(days=240), end); wins.append((s, e)); s = s + dt.timedelta(days=180)
-pt = TrendReq(hl="en-US", tz=0, timeout=(10, 30), retries=3, backoff_factor=2)
+pt = TrendReq(hl="en-US", tz=0, timeout=(10, 30))
 with open(os.path.join(out, "search_history_windows.csv"), "w", newline="") as f:
     w = csv.writer(f); w.writerow(["window", "date"] + TERMS)
     for a, b in wins:
