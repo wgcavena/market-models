@@ -33,28 +33,34 @@ def parse(txt):
 pages, rows = [], []
 for f in films.itertuples():
     if time.time() - T0 > 80 * 60: print("time guard"); break
-    yr = f.close.year
-    hits = []
-    for q in [f'"{f.film}" {yr} film', f"{f.film} film", f.film]:
-        hits = api(action="query", list="search", srsearch=q, srlimit=5).get("query", {}).get("search", [])
-        if hits: break
-    if not hits: pages.append([f.film, "", "no hit"]); continue
-    norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
-    pick = next((h["title"] for h in hits if norm(h["title"].split(" (")[0]) == norm(f.film)), hits[0]["title"])
-    start = (f.close - pd.Timedelta(days=75)).strftime("%Y-%m-%dT%H:%M:%SZ"); end = (f.close + pd.Timedelta(days=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
-    cont, last, nrev = {}, None, 0
+    yr = f.close.year; pick = None
+    cands = [f"{f.film} ({yr} film)", f"{f.film} ({yr-1} film)", f"{f.film} (film)", f.film]
+    hits = api(action="query", list="search", srsearch=f'{f.film} {yr} film', srlimit=5).get("query", {}).get("search", [])
+    cands += [h["title"] for h in hits]
+    for c in cands:
+        j = api(action="query", prop="revisions", titles=c, redirects=1, rvprop="content", rvslots="main")
+        pg = (j.get("query", {}).get("pages") or [{}])[0]
+        txt = ((pg.get("revisions") or [{}])[0].get("slots", {}).get("main", {}).get("content", "")) if not pg.get("missing") else ""
+        if re.search(r"\{\{\s*Infobox film", txt, re.I) and str(yr) in txt[:6000] or (re.search(r"\{\{\s*Infobox film", txt, re.I) and str(yr-1) in txt[:6000]):
+            pick = pg["title"]; break
+    if not pick: pages.append([f.film, "", "no film page"]); print(f.film, "-> no film page", flush=True); continue
+    start = (f.close - pd.Timedelta(days=100)).strftime("%Y-%m-%dT%H:%M:%SZ"); end = (f.close + pd.Timedelta(days=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    cont, last, nrev, nocontent, nparsed = {}, None, 0, 0, 0
     while True:
         j = api(action="query", prop="revisions", titles=pick, redirects=1, rvprop="timestamp|content", rvslots="main",
                 rvlimit=50, rvdir="newer", rvstart=start, rvend=end, **cont)
         pg = (j.get("query", {}).get("pages") or [{}])[0]
+        if j.get("warnings"): print("  warn", str(j["warnings"])[:200])
         for rv in pg.get("revisions", []):
-            nrev += 1; got = parse(rv.get("slots", {}).get("main", {}).get("content", ""))
+            nrev += 1; body = rv.get("slots", {}).get("main", {}).get("content")
+            if body is None: nocontent += 1; continue
+            got = parse(body); nparsed += bool(got)
             if got and got != last:
                 rows.append([f.film, f.close.isoformat(), pg.get("title"), rv["timestamp"], got[0], got[1]]); last = got
         if "continue" not in j: break
         cont = j["continue"]; time.sleep(0.3)
-    pages.append([f.film, pg.get("title", pick), f"{nrev} revs"])
-    print(f.film, "->", pg.get("title", pick), nrev, "revs", flush=True); time.sleep(0.3)
+    pages.append([f.film, pick, f"{nrev} revs, {nocontent} no content, {nparsed} parsed"])
+    print(f.film, "->", pick, nrev, "revs", nocontent, "nocontent", nparsed, "parsed", flush=True); time.sleep(0.3)
 with open(os.path.join(OUT, "rt_wiki_timeline.csv"), "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(["film", "close", "page", "rev_ts", "score", "n_reviews"]); w.writerows(rows)
 with open(os.path.join(OUT, "rt_wiki_pages.csv"), "w", newline="") as fh:
