@@ -61,8 +61,18 @@ The NO rule made $11.9K on films implied <75 vs $1.1K on 75+ — **but only in A
 ($2.6K vs $2.1K) and the slide was larger for 75+ films. Unstable across halves, so the rule stays as is. Watch it in paper trading.
 
 ## 6. Wikipedia score timelines (backfill/rt_wiki_timeline.py)
-Editors record the Tomatometer and review count in each film's reception section; revision history gives a timeline.
-First pass (28 films): **too stale to use as a live score.** Even 2h before settlement, the Wikipedia score differed from the final by
-~7 points (sd), while the market was nearly exact; editors update irregularly, so "current per Wikipedia" is often days old.
-A walk-forward model built on it lost badly to the market (Brier 0.142 vs 0.031; taker trades −$5K). Re-running on the full set
-with better page matching to confirm. A real live score feed would need a licensed source (e.g. OMDb API key).
+Editors record the Tomatometer and review count in each film's reception section; revision history gives a timeline (47 of 100 films matched).
+- **Too laggy to trade on directly:** 2h before settlement the Wikipedia score still differs from final by ~4 points (sd); a walk-forward
+  model on it lost to the market (Brier 0.090 vs 0.029). A real live score feed would need a licensed source (e.g. OMDb API).
+- **But it dates when reviews come out:** the first Wikipedia score appears a median **5 days** before settlement (IQR 3–9).
+
+## 7. The edge is pre-review optimism
+Splitting the NO rule (35–80¢, 1–2 weeks out) by whether any reviews were published at entry (films with a timeline):
+
+| at entry | trades | films | P&L | per trade | NO won |
+|---|---|---|---|---|---|
+| **no reviews yet** | 155 | 36 | **+$6,968** | $45 | 64% |
+| reviews out | 22 | 11 | −$45 | −$2 | 45% |
+
+Before critics publish, the market's guess runs high; once reviews land it corrects within days and the edge is gone.
+**Practical rule:** buy NO on mid-priced strikes only before the review embargo lifts. The paper trader (168–336h) is mostly in that window.
