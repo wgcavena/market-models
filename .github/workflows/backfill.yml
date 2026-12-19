@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       job:
-        description: "kalshi_tsa_trades | search_history | probe_wait_times | probe_sources2"
+        description: "kalshi_rt_history | kalshi_tsa_trades | search_history | probe_wait_times | probe_sources2"
         required: true
 permissions:
   contents: write
