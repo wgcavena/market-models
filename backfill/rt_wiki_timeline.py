@@ -20,13 +20,15 @@ def api(**p):
         return r.json()
     return {}
 
-PATS = [re.compile(r"Rotten Tomatoes prose\s*\|\s*(\d{1,3})\s*\|[^|}]*\|\s*([\d,]+)", re.I),
-        re.compile(r"Rotten Tomatoes.{0,400}?(\d{1,3})%.{0,200}?([\d,]+)\s+(?:critics|reviews|critic)", re.I | re.S)]
+PATS = [re.compile(r"Rotten Tomatoes prose\s*\|\s*(\d{1,3})\s*\|[^|}]*\|\s*(\d[\d,]*)", re.I),
+        re.compile(r"Rotten Tomatoes prose[^}]*?score\s*=\s*(\d{1,3})[^}]*?reviews\s*=\s*(\d[\d,]*)", re.I | re.S),
+        re.compile(r"Rotten Tomatoes.{0,400}?(\d{1,3})%.{0,200}?(\d[\d,]*)\s+(?:critics|reviews|critic)", re.I | re.S)]
 def parse(txt):
     for p in PATS:
         m = p.search(txt or "")
         if m:
-            s, n = int(m.group(1)), int(m.group(2).replace(",", ""))
+            try: s, n = int(m.group(1)), int(m.group(2).replace(",", ""))
+            except ValueError: continue
             if 0 <= s <= 100 and n > 0: return s, n
     return None
 
