@@ -957,3 +957,21 @@ ts,airport,event,severity,onset,ends,headline
 2026-12-31T07:55:24+00:00,SAN,High Surf Advisory,Minor,2026-12-30T22:50:00-08:00,2027-01-02T16:00:00-08:00,High Surf Advisory issued December 30 at 10:50PM PST until January 2 at 4:00PM PST by NWS San Diego CA
 2026-12-31T07:55:24+00:00,SAN,Coastal Flood Advisory,Minor,2026-12-31T16:00:00-08:00,2027-01-02T10:00:00-08:00,Coastal Flood Advisory issued December 30 at 10:50PM PST until January 2 at 10:00AM PST by NWS San Diego CA
 2026-12-31T07:55:24+00:00,SAN,Flood Watch,Severe,2027-01-01T02:00:00-08:00,2027-01-02T08:00:00-08:00,Flood Watch issued December 30 at 12:08PM PST until January 2 at 8:00AM PST by NWS San Diego CA
+2026-12-31T16:19:34+00:00,LAX,Flood Advisory,Minor,2026-12-31T05:02:00-08:00,2026-12-31T10:00:00-08:00,Flood Advisory issued December 31 at 5:02AM PST until December 31 at 10:00AM PST by NWS Los Angeles/Oxnard CA
+2026-12-31T16:19:34+00:00,LAX,Wind Advisory,Moderate,2026-12-31T21:00:00-08:00,2027-01-02T03:00:00-08:00,Wind Advisory issued December 31 at 1:56AM PST until January 2 at 3:00AM PST by NWS Los Angeles/Oxnard CA
+2026-12-31T16:19:34+00:00,LAX,Coastal Flood Advisory,Minor,2026-12-31T00:00:00-08:00,2027-01-02T09:00:00-08:00,Coastal Flood Advisory issued December 30 at 7:44PM PST until January 2 at 9:00AM PST by NWS Los Angeles/Oxnard CA
+2026-12-31T16:19:34+00:00,LAX,High Surf Advisory,Minor,2026-12-30T19:44:00-08:00,2027-01-02T14:00:00-08:00,High Surf Advisory issued December 30 at 7:44PM PST until January 2 at 2:00PM PST by NWS Los Angeles/Oxnard CA
+2026-12-31T16:19:34+00:00,LAX,Flood Watch,Severe,2026-12-30T22:00:00-08:00,2027-01-02T04:00:00-08:00,Flood Watch issued December 30 at 2:54PM PST until January 2 at 4:00AM PST by NWS Los Angeles/Oxnard CA
+2026-12-31T16:19:34+00:00,LAS,Wind Advisory,Moderate,2027-01-01T04:00:00-08:00,2027-01-01T16:00:00-08:00,Wind Advisory issued December 31 at 3:57AM PST until January 1 at 4:00PM PST by NWS Las Vegas NV
+2026-12-31T16:19:34+00:00,LAS,Flood Watch,Severe,2027-01-01T04:00:00-08:00,2027-01-02T10:00:00-08:00,Flood Watch issued December 31 at 3:36AM PST until January 2 at 10:00AM PST by NWS Las Vegas NV
+2026-12-31T16:19:34+00:00,SEA,Coastal Flood Advisory,Minor,2026-12-31T07:00:00-08:00,2026-12-31T13:00:00-08:00,Coastal Flood Advisory issued December 31 at 12:35AM PST until December 31 at 1:00PM PST by NWS Seattle WA
+2026-12-31T16:19:34+00:00,SFO,Flood Watch,Severe,2026-12-31T03:52:00-08:00,2027-01-02T04:00:00-08:00,Flood Watch issued December 31 at 3:52AM PST until January 2 at 4:00AM PST by NWS San Francisco CA
+2026-12-31T16:19:34+00:00,SFO,Coastal Flood Advisory,Minor,2026-12-30T23:52:00-08:00,2027-01-01T10:00:00-08:00,Coastal Flood Advisory issued December 30 at 11:52PM PST until January 1 at 10:00AM PST by NWS San Francisco CA
+2026-12-31T16:19:34+00:00,PHX,Wind Advisory,Moderate,2027-01-01T20:00:00-08:00,2027-01-02T01:00:00-08:00,Wind Advisory issued December 31 at 8:03AM PST until January 2 at 1:00AM PST by NWS Phoenix AZ
+2026-12-31T16:19:34+00:00,PHX,Air Quality Alert,Unknown,2026-12-30T09:59:00-07:00,,Air Quality Alert issued December 30 at 9:59AM MST by NWS Phoenix AZ
+2026-12-31T16:19:34+00:00,FLL,Rip Current Statement,Moderate,2026-12-31T00:21:00-05:00,2027-01-01T13:00:00-05:00,Rip Current Statement issued December 31 at 12:21AM EST until January 1 at 1:00PM EST by NWS Miami FL
+2026-12-31T16:19:34+00:00,SAN,Flood Watch,Severe,2027-01-01T02:00:00-08:00,2027-01-02T08:00:00-08:00,Flood Watch issued December 31 at 1:44AM PST until January 2 at 8:00AM PST by NWS San Diego CA
+2026-12-31T16:19:34+00:00,SAN,Wind Advisory,Moderate,2027-01-01T04:00:00-08:00,2027-01-01T20:00:00-08:00,Wind Advisory issued December 31 at 1:39AM PST until January 1 at 8:00PM PST by NWS San Diego CA
+2026-12-31T16:19:34+00:00,SAN,Coastal Flood Advisory,Minor,2026-12-30T22:50:00-08:00,2027-01-02T10:00:00-08:00,The Coastal Flood Advisory has been cancelled.
+2026-12-31T16:19:34+00:00,SAN,High Surf Advisory,Minor,2026-12-30T22:50:00-08:00,2027-01-02T16:00:00-08:00,High Surf Advisory issued December 30 at 10:50PM PST until January 2 at 4:00PM PST by NWS San Diego CA
+2026-12-31T16:19:34+00:00,SAN,Coastal Flood Advisory,Minor,2026-12-31T16:00:00-08:00,2027-01-02T10:00:00-08:00,Coastal Flood Advisory issued December 30 at 10:50PM PST until January 2 at 10:00AM PST by NWS San Diego CA
