@@ -1,0 +1,11 @@
+ts,airport,route,travel_s,free_flow_s,delay_s
+2027-01-01T03:45:32+00:00,ATL,I-85 to terminal,885,844,0
+2027-01-01T03:45:32+00:00,DFW,TX-114 north entry to terminals,681,678,0
+2027-01-01T03:45:32+00:00,DEN,Pena Blvd from I-70,1063,1011,0
+2027-01-01T03:45:32+00:00,ORD,I-190 from I-294,472,468,0
+2027-01-01T03:45:32+00:00,LAX,I-105 to World Way,827,792,0
+2027-01-01T03:45:32+00:00,JFK,Van Wyck to terminals,1321,1272,0
+2027-01-01T03:45:32+00:00,LAS,I-15 Tropicana to terminal,1106,1047,0
+2027-01-01T03:45:32+00:00,MCO,SR-528 to terminal,549,530,0
+2027-01-01T03:45:32+00:00,CLT,Billy Graham Pkwy to terminal,867,827,0
+2027-01-01T03:45:32+00:00,SEA,SR-518 to terminal,770,713,0
